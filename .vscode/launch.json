@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: File Explorer Simulator",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/file_explorer_sim.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

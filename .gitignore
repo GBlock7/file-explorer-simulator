@@ -31,7 +31,8 @@ share/python-wheels/
 .python-version
 
 # VS Code
-.vscode/
+.vscode/*
+!.vscode/launch.json
 
 # macOS
 .DS_Store
