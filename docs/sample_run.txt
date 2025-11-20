@@ -1,0 +1,40 @@
+Recursive search test: PASS
+File Explorer Simulator. Type 'help' for commands.
+> add_dir 1 Projects
+Added directory 'Projects' at root.
+> add_dir 2 Media
+Added directory 'Media' at root.
+> add_file 3 notes.txt 12
+Added file 'notes.txt' at root.
+> add_file 4 todo.md 3
+Added file 'todo.md' at root.
+> add_sub 1 5 App 0 dir
+Added directory 'App' under 'Projects'.
+> add_sub 1 6 main.py 9 file
+Added file 'main.py' under 'Projects'.
+> add_sub 2 7 song.mp3 5120 file
+Added file 'song.mp3' under 'Media'.
+> show
+[D] Projects (id=1, size=0)
+  [D] App (id=5, size=0)
+  [F] main.py (id=6, size=9)
+[D] Media (id=2, size=0)
+  [F] song.mp3 (id=7, size=5120)
+[F] notes.txt (id=3, size=12)
+[F] todo.md (id=4, size=3)
+> sort
+Root items sorted ascending by size.
+> show
+[D] Projects (id=1, size=0)
+  [D] App (id=5, size=0)
+  [F] main.py (id=6, size=9)
+[D] Media (id=2, size=0)
+  [F] song.mp3 (id=7, size=5120)
+[F] todo.md (id=4, size=3)
+[F] notes.txt (id=3, size=12)
+> print 6
+Queued 'main.py' for printing.
+> show_queue
+1. main.py (id=6, size=9)
+> exit
+Goodbye.
